@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies...
+pip install -r requirements.txt
+
+echo Starting Fact-Checking Platform...
+python -m streamlit run app.py
